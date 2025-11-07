@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<h2>Simple Chat App</h2>
+<div id="login">
+  <input id="username" placeholder="Username"/>
+  <input id="password" placeholder="Password" type="password"/>
+  <button onclick="login()">Login</button>
+</div>
+<div id="chat" style="display:none">
+  <div id="rooms">
+    <button onclick="join('general')">Join General</button>
+  </div>
+  <div id="messages" style="border:1px solid #ccc;height:200px;overflow:auto"></div>
+  <input id="msg"/>
+  <button onclick="send()">Send</button>
+</div>
+<script src="/static/js/chat.js"></script>
+</body>
+</html>
